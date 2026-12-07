@@ -1,0 +1,77 @@
+{
+  "$schema": "https://raw.githubusercontent.com/LILYGO-UI/packages/main/registry-release.schema.json",
+  "schema_version": 1,
+  "status": "published",
+  "submitted_by": "lbuque",
+  "manifest": {
+    "$schema": "https://raw.githubusercontent.com/LILYGO-UI/packages/main/publish.schema.json",
+    "schema_version": 1,
+    "package": "lilygo-ui-disk-speed-test",
+    "version": "0.1.0",
+    "app_id": "cc.lilygo.ui.DiskSpeedTest",
+    "title": "Disk Speed Test",
+    "summary": "A visual disk throughput benchmark for LILYGO UI",
+    "description": "Measure sequential and random disk I/O with four independently runnable workloads in MB/s or IOPS.",
+    "authors": [
+      {
+        "name": "lbuque",
+        "email": "110239031@qq.com"
+      }
+    ],
+    "categories": [
+      "System",
+      "Utilities"
+    ],
+    "license": "MIT",
+    "source_repo": "https://github.com/LILYGO-UI/disk-speed-test",
+    "homepage": "https://github.com/LILYGO-UI/disk-speed-test",
+    "assets": {
+      "icon": "assets/sha256/e1/e10d7b2b6d2069a517a84301f9078e8709da99e4f116cd9627fe4c8255d8cd6e.png",
+      "screenshots": [
+        {
+          "path": "assets/sha256/61/61ec8eeb61b5b18475d49e315c12229a498e9bb59d347528712bdfd2672df9c3.png",
+          "caption": "Read and write throughput in landscape"
+        },
+        {
+          "path": "assets/sha256/17/177e16e3099180fbdd2f1cdb4799c3eb14a8cfefa58a0df07933628f605045b4.png",
+          "caption": "Read and write throughput in portrait"
+        }
+      ]
+    },
+    "permissions": [
+      {
+        "id": "filesystem",
+        "reason": "Measure read and write performance using a private temporary file in the selected directory.",
+        "access": "read-write",
+        "scope": "shared-data"
+      }
+    ],
+    "compatibility": {
+      "architectures": [
+        "arm64"
+      ],
+      "min_appkit_version": "0.1.0"
+    },
+    "launcher": {
+      "order": 90
+    }
+  },
+  "artifact": {
+    "architecture": "arm64",
+    "size": 1155622,
+    "sha256": "3a84252bf62d118f0df6743c847b6274c2c6a989a8c2beba183083126ea884c5",
+    "media_type": "application/vnd.debian.binary-package",
+    "source": {
+      "repository": "lbuque/packages",
+      "tag": "lpm-staging-lilygo-ui-disk-speed-test-0.1.0-3a84252bf62d",
+      "asset": "sha256-3a84252bf62d118f0df6743c847b6274c2c6a989a8c2beba183083126ea884c5.deb",
+      "url": "https://github.com/lbuque/packages/releases/download/lpm-staging-lilygo-ui-disk-speed-test-0.1.0-3a84252bf62d/sha256-3a84252bf62d118f0df6743c847b6274c2c6a989a8c2beba183083126ea884c5.deb"
+    },
+    "central": {
+      "repository": "LILYGO-UI/packages",
+      "tag": "apt-pool-lilygo-ui-disk-speed-test",
+      "asset": "sha256-3a84252bf62d118f0df6743c847b6274c2c6a989a8c2beba183083126ea884c5.deb",
+      "url": "https://github.com/LILYGO-UI/packages/releases/download/apt-pool-lilygo-ui-disk-speed-test/sha256-3a84252bf62d118f0df6743c847b6274c2c6a989a8c2beba183083126ea884c5.deb"
+    }
+  }
+}
