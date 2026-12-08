@@ -1,0 +1,81 @@
+{
+  "$schema": "https://raw.githubusercontent.com/LILYGO-UI/packages/main/registry-release.schema.json",
+  "schema_version": 1,
+  "status": "published",
+  "submitted_by": "lbuque",
+  "manifest": {
+    "$schema": "https://raw.githubusercontent.com/LILYGO-UI/packages/main/publish.schema.json",
+    "schema_version": 1,
+    "package": "lilygo-ui-dskutl",
+    "version": "0.1.0",
+    "app_id": "cc.lilygo.ui.Dskutl",
+    "title": "Disk Utility",
+    "summary": "View storage usage and manage removable disks",
+    "description": "Browse disks and their partitions, inspect usage and mount status, and manage partitions on removable media.",
+    "authors": [
+      {
+        "name": "lbuque",
+        "email": "110239031@qq.com"
+      }
+    ],
+    "categories": [
+      "System",
+      "Utilities"
+    ],
+    "license": "MIT",
+    "source_repo": "https://github.com/LILYGO-UI/dskutl",
+    "homepage": "https://github.com/LILYGO-UI/dskutl",
+    "assets": {
+      "icon": "assets/sha256/ef/efde3a584d72230af3b171a57af0c0452305d3994a36247898b7aa2e283fde4f.png",
+      "screenshots": [
+        {
+          "path": "assets/sha256/ba/ba5cc9d89a1352abca5d3356ec6552248f3dcda6b2dba38aff3f02311ed4388f.png",
+          "caption": "Partition details and the device sidebar in portrait (simulated volumes)"
+        },
+        {
+          "path": "assets/sha256/3e/3e98b66a701d8813c56bbcd1a742047109c85377b2cb369ebb0cf5ee1cd9e6f9.png",
+          "caption": "Mounted partition usage and properties in landscape (simulated volumes)"
+        },
+        {
+          "path": "assets/sha256/cb/cbfc58513c8973ef4b1334d84b6889cc111248de5065cd6ce646f0452362ff5c.png",
+          "caption": "Partition coverage on a removable disk (simulated volumes)"
+        }
+      ]
+    },
+    "permissions": [
+      {
+        "id": "filesystem",
+        "reason": "Mount, create, delete and format partitions on user-selected removable media.",
+        "access": "read-write",
+        "scope": "removable-storage"
+      }
+    ],
+    "compatibility": {
+      "architectures": [
+        "riscv64"
+      ],
+      "min_appkit_version": "0.1.0"
+    },
+    "launcher": {
+      "order": 90
+    }
+  },
+  "artifact": {
+    "architecture": "riscv64",
+    "size": 611648,
+    "sha256": "c99403f0e424b4000d4d1e1733ba271a7fe710a53334aeae727bd58320faf521",
+    "media_type": "application/vnd.debian.binary-package",
+    "source": {
+      "repository": "lbuque/packages",
+      "tag": "lpm-staging-lilygo-ui-dskutl-0.1.0-c99403f0e424",
+      "asset": "sha256-c99403f0e424b4000d4d1e1733ba271a7fe710a53334aeae727bd58320faf521.deb",
+      "url": "https://github.com/lbuque/packages/releases/download/lpm-staging-lilygo-ui-dskutl-0.1.0-c99403f0e424/sha256-c99403f0e424b4000d4d1e1733ba271a7fe710a53334aeae727bd58320faf521.deb"
+    },
+    "central": {
+      "repository": "LILYGO-UI/packages",
+      "tag": "apt-pool-lilygo-ui-dskutl",
+      "asset": "sha256-c99403f0e424b4000d4d1e1733ba271a7fe710a53334aeae727bd58320faf521.deb",
+      "url": "https://github.com/LILYGO-UI/packages/releases/download/apt-pool-lilygo-ui-dskutl/sha256-c99403f0e424b4000d4d1e1733ba271a7fe710a53334aeae727bd58320faf521.deb"
+    }
+  }
+}
