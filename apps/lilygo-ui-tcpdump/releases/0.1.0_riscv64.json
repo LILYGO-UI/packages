@@ -1,0 +1,75 @@
+{
+  "$schema": "https://raw.githubusercontent.com/LILYGO-UI/packages/main/registry-release.schema.json",
+  "schema_version": 1,
+  "status": "published",
+  "submitted_by": "lbuque",
+  "manifest": {
+    "$schema": "https://raw.githubusercontent.com/LILYGO-UI/packages/main/publish.schema.json",
+    "schema_version": 1,
+    "package": "lilygo-ui-tcpdump",
+    "version": "0.1.0",
+    "app_id": "cc.lilygo.ui.Tcpdump",
+    "title": "tcpdump",
+    "summary": "Inspect network traffic and USB transfers in real time",
+    "description": "Use tcpdump and usbmon to inspect local captures, endpoints, transfer lengths and protocol details.",
+    "authors": [
+      {
+        "name": "LILYGO UI",
+        "email": "110239031@qq.com"
+      }
+    ],
+    "categories": [
+      "Network",
+      "Utilities"
+    ],
+    "license": "MIT",
+    "source_repo": "https://github.com/LILYGO-UI/tcpdump.git",
+    "homepage": "https://github.com/LILYGO-UI/tcpdump.git",
+    "assets": {
+      "icon": "assets/sha256/a3/a31b2c1acc86226f35ddff5f5401566ae7597fee9e6f2f057e481f6fa67cd816.png",
+      "screenshots": [
+        {
+          "path": "assets/sha256/ba/bacd40f0e867909bf74101dc6c9b0287553de2b9e43136e32e98ecc4fcc84f19.png",
+          "caption": "Network capture in landscape"
+        },
+        {
+          "path": "assets/sha256/17/17350e00842498ce5029bbe67fa82c675009ee1959349c7ab7a294477de34dc1.png",
+          "caption": "USB capture in portrait"
+        }
+      ]
+    },
+    "permissions": [
+      {
+        "id": "network",
+        "reason": "Inspect local network traffic through tcpdump"
+      }
+    ],
+    "compatibility": {
+      "architectures": [
+        "riscv64"
+      ],
+      "min_appkit_version": "0.1.0"
+    },
+    "launcher": {
+      "order": 91
+    }
+  },
+  "artifact": {
+    "architecture": "riscv64",
+    "size": 696402,
+    "sha256": "7789bf15bea3b2ee3755d76f8689db4f02895008908a2cf611e373d494db3fee",
+    "media_type": "application/vnd.debian.binary-package",
+    "source": {
+      "repository": "lbuque/packages",
+      "tag": "lpm-staging-lilygo-ui-tcpdump-0.1.0-7789bf15bea3",
+      "asset": "sha256-7789bf15bea3b2ee3755d76f8689db4f02895008908a2cf611e373d494db3fee.deb",
+      "url": "https://github.com/lbuque/packages/releases/download/lpm-staging-lilygo-ui-tcpdump-0.1.0-7789bf15bea3/sha256-7789bf15bea3b2ee3755d76f8689db4f02895008908a2cf611e373d494db3fee.deb"
+    },
+    "central": {
+      "repository": "LILYGO-UI/packages",
+      "tag": "apt-pool-lilygo-ui-tcpdump",
+      "asset": "sha256-7789bf15bea3b2ee3755d76f8689db4f02895008908a2cf611e373d494db3fee.deb",
+      "url": "https://github.com/LILYGO-UI/packages/releases/download/apt-pool-lilygo-ui-tcpdump/sha256-7789bf15bea3b2ee3755d76f8689db4f02895008908a2cf611e373d494db3fee.deb"
+    }
+  }
+}
