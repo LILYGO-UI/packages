@@ -1,0 +1,70 @@
+{
+  "$schema": "https://raw.githubusercontent.com/LILYGO-UI/packages/main/registry-release.schema.json",
+  "schema_version": 1,
+  "status": "published",
+  "submitted_by": "lbuque",
+  "manifest": {
+    "$schema": "https://raw.githubusercontent.com/LILYGO-UI/packages/main/publish.schema.json",
+    "schema_version": 1,
+    "package": "lilygo-ui-system-info",
+    "version": "0.1.0",
+    "app_id": "cc.lilygo.ui.SystemInfo",
+    "title": "System Information",
+    "summary": "View local hardware, storage, and network interfaces",
+    "description": "Browse the processor, memory, storage volumes, peripherals, buses, and network interfaces reported by this device, with on-demand refresh.",
+    "authors": [
+      {
+        "name": "lbuque",
+        "email": "110239031@qq.com"
+      }
+    ],
+    "categories": [
+      "System",
+      "Utilities"
+    ],
+    "license": "MIT",
+    "source_repo": "https://github.com/LILYGO-UI",
+    "homepage": "https://github.com/LILYGO-UI",
+    "assets": {
+      "icon": "assets/sha256/ee/eec310bb9604fdbe80a1e204caa1fdaae82e530462efa8d22a0b3a1c10ca0393.png",
+      "screenshots": [
+        {
+          "path": "assets/sha256/59/593a189098191638a2d49a553a025043c692467cec2296a49f643c93699c78ae.png",
+          "caption": "Landscape view of physical memory and swap space (simulator example)"
+        },
+        {
+          "path": "assets/sha256/0f/0fa95dc85e373130f551a4f4addec34eee8ff87fe66e8e1902a93da7bd98c723.png",
+          "caption": "Portrait view of the device overview and category list (simulator example)"
+        }
+      ]
+    },
+    "permissions": [],
+    "compatibility": {
+      "architectures": [
+        "arm64"
+      ],
+      "min_appkit_version": "0.1.0"
+    },
+    "launcher": {
+      "order": 90
+    }
+  },
+  "artifact": {
+    "architecture": "arm64",
+    "size": 1157226,
+    "sha256": "3252590b877de50e412feb4b3def17c78b1ddc729a381423769e50f7a062d8c8",
+    "media_type": "application/vnd.debian.binary-package",
+    "source": {
+      "repository": "lbuque/packages",
+      "tag": "lpm-staging-lilygo-ui-system-info-0.1.0-3252590b877d",
+      "asset": "sha256-3252590b877de50e412feb4b3def17c78b1ddc729a381423769e50f7a062d8c8.deb",
+      "url": "https://github.com/lbuque/packages/releases/download/lpm-staging-lilygo-ui-system-info-0.1.0-3252590b877d/sha256-3252590b877de50e412feb4b3def17c78b1ddc729a381423769e50f7a062d8c8.deb"
+    },
+    "central": {
+      "repository": "LILYGO-UI/packages",
+      "tag": "apt-pool-lilygo-ui-system-info",
+      "asset": "sha256-3252590b877de50e412feb4b3def17c78b1ddc729a381423769e50f7a062d8c8.deb",
+      "url": "https://github.com/LILYGO-UI/packages/releases/download/apt-pool-lilygo-ui-system-info/sha256-3252590b877de50e412feb4b3def17c78b1ddc729a381423769e50f7a062d8c8.deb"
+    }
+  }
+}
