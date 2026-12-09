@@ -1,0 +1,89 @@
+{
+  "$schema": "https://raw.githubusercontent.com/LILYGO-UI/packages/main/registry-release.schema.json",
+  "schema_version": 1,
+  "status": "published",
+  "submitted_by": "lbuque",
+  "manifest": {
+    "$schema": "https://raw.githubusercontent.com/LILYGO-UI/packages/main/publish.schema.json",
+    "schema_version": 1,
+    "package": "lilygo-ui-rtl-sdr",
+    "version": "0.1.0",
+    "app_id": "cc.lilygo.ui.RtlSdr",
+    "title": "RTL-SDR",
+    "summary": "Receive analog and digital radio, decode messages, and predict satellite passes",
+    "description": "A software-defined radio for LILYGO UI with analog demodulation, ADS-B, AIS, ACARS, APRS, weather fax, DAB/DAB+, RFI measurements, and SGP4 satellite pass predictions.",
+    "authors": [
+      {
+        "name": "lbuque",
+        "email": "110239031@qq.com"
+      }
+    ],
+    "categories": [
+      "Science",
+      "Multimedia"
+    ],
+    "license": "GPL-3.0-only",
+    "source_repo": "https://github.com/LILYGO-UI/rtl-sdr",
+    "homepage": "https://github.com/LILYGO-UI/rtl-sdr",
+    "assets": {
+      "icon": "assets/sha256/ec/ec194550b90b57429d5be659f3da5976104cd8a971ac7f9275f0eb89530ec110.png",
+      "screenshots": [
+        {
+          "path": "assets/sha256/3f/3fbf79ce9799cdcc55ee0cfebd2c7298d72be2323e75402ee906d28697d49521.png",
+          "caption": "Landscape receiver with simulated IQ samples"
+        },
+        {
+          "path": "assets/sha256/9f/9f3e85a3e3e487d189e903965c03a369893f9e4067b8fbf9f6f826875d22af40.png",
+          "caption": "Portrait receiver with simulated IQ samples"
+        },
+        {
+          "path": "assets/sha256/1d/1df460791e99d36441cd678ae25014d1d3422e51462446c1522d5adce8105f38.png",
+          "caption": "Receiver mode menu"
+        },
+        {
+          "path": "assets/sha256/7b/7b4d778ee40d789ccbe861e05f5585e7668182a944ef5111c84b9cd3e6d47e7f.png",
+          "caption": "SGP4 satellite pass predictions and observer settings"
+        }
+      ]
+    },
+    "permissions": [
+      {
+        "id": "filesystem",
+        "reason": "Save weather fax images, observer coordinates, radio stations, and orbital elements",
+        "access": "read-write",
+        "scope": "app-data"
+      },
+      {
+        "id": "network",
+        "reason": "Update amateur and weather satellite orbital elements from CelesTrak on request"
+      }
+    ],
+    "compatibility": {
+      "architectures": [
+        "riscv64"
+      ],
+      "min_appkit_version": "0.1.0"
+    },
+    "launcher": {
+      "order": 90
+    }
+  },
+  "artifact": {
+    "architecture": "riscv64",
+    "size": 1530902,
+    "sha256": "b3bdb1b129638bf9076189ef4978e286e58c2a9bf781a1f4ecd359d637f5f679",
+    "media_type": "application/vnd.debian.binary-package",
+    "source": {
+      "repository": "lbuque/packages",
+      "tag": "lpm-staging-lilygo-ui-rtl-sdr-0.1.0-b3bdb1b12963",
+      "asset": "sha256-b3bdb1b129638bf9076189ef4978e286e58c2a9bf781a1f4ecd359d637f5f679.deb",
+      "url": "https://github.com/lbuque/packages/releases/download/lpm-staging-lilygo-ui-rtl-sdr-0.1.0-b3bdb1b12963/sha256-b3bdb1b129638bf9076189ef4978e286e58c2a9bf781a1f4ecd359d637f5f679.deb"
+    },
+    "central": {
+      "repository": "LILYGO-UI/packages",
+      "tag": "apt-pool-lilygo-ui-rtl-sdr",
+      "asset": "sha256-b3bdb1b129638bf9076189ef4978e286e58c2a9bf781a1f4ecd359d637f5f679.deb",
+      "url": "https://github.com/LILYGO-UI/packages/releases/download/apt-pool-lilygo-ui-rtl-sdr/sha256-b3bdb1b129638bf9076189ef4978e286e58c2a9bf781a1f4ecd359d637f5f679.deb"
+    }
+  }
+}
