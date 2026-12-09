@@ -1,0 +1,79 @@
+{
+  "$schema": "https://raw.githubusercontent.com/LILYGO-UI/packages/main/registry-release.schema.json",
+  "schema_version": 1,
+  "status": "published",
+  "submitted_by": "lbuque",
+  "manifest": {
+    "$schema": "https://raw.githubusercontent.com/LILYGO-UI/packages/main/publish.schema.json",
+    "schema_version": 1,
+    "package": "lilygo-ui-lora-sdr",
+    "version": "0.1.0",
+    "app_id": "cc.lilygo.ui.LoraSdr",
+    "title": "LoRa SDR",
+    "summary": "Explore the spectrum and listen with the onboard LR2021",
+    "description": "A receive-only SDR for the LR2021 with live I/Q spectrum snapshots, a waterfall, RF tuning and analog audio demodulation.",
+    "authors": [
+      {
+        "name": "lbuque",
+        "email": "110239031@qq.com"
+      }
+    ],
+    "categories": [
+      "Science",
+      "Multimedia"
+    ],
+    "license": "GPL-3.0-only",
+    "source_repo": "https://github.com/LILYGO-UI/lora-sdr",
+    "homepage": "https://github.com/LILYGO-UI/lora-sdr",
+    "assets": {
+      "icon": "assets/sha256/1c/1ccea0fae0ef640dbd80e878cba0920c3ec5b3dac4594cd8201b62469b26ce29.png",
+      "screenshots": [
+        {
+          "path": "assets/sha256/c5/c509423f7b5f2c136d45127cc92e5c314db9a93c29860685e2373a389aafffb9.png",
+          "caption": "LR2021 spectrum and waterfall with a test signal"
+        },
+        {
+          "path": "assets/sha256/02/02a76c124d18cd01125bdc4b9c80a7b61b7ec51c62c6cfa06dbe04474231d7db.png",
+          "caption": "Portrait receiver with a test signal"
+        }
+      ]
+    },
+    "permissions": [
+      {
+        "id": "spi",
+        "reason": "Read samples from the onboard LR2021"
+      },
+      {
+        "id": "gpio",
+        "reason": "Claim the radio reset and BUSY lines during reception"
+      }
+    ],
+    "compatibility": {
+      "architectures": [
+        "arm64"
+      ],
+      "min_appkit_version": "0.1.0"
+    },
+    "launcher": {
+      "order": 90
+    }
+  },
+  "artifact": {
+    "architecture": "arm64",
+    "size": 1134478,
+    "sha256": "7f1f273d9e8bc14178c0f492cad3409c9751b0948979edc5b237373da103bd19",
+    "media_type": "application/vnd.debian.binary-package",
+    "source": {
+      "repository": "lbuque/packages",
+      "tag": "lpm-staging-lilygo-ui-lora-sdr-0.1.0-7f1f273d9e8b",
+      "asset": "sha256-7f1f273d9e8bc14178c0f492cad3409c9751b0948979edc5b237373da103bd19.deb",
+      "url": "https://github.com/lbuque/packages/releases/download/lpm-staging-lilygo-ui-lora-sdr-0.1.0-7f1f273d9e8b/sha256-7f1f273d9e8bc14178c0f492cad3409c9751b0948979edc5b237373da103bd19.deb"
+    },
+    "central": {
+      "repository": "LILYGO-UI/packages",
+      "tag": "apt-pool-lilygo-ui-lora-sdr",
+      "asset": "sha256-7f1f273d9e8bc14178c0f492cad3409c9751b0948979edc5b237373da103bd19.deb",
+      "url": "https://github.com/LILYGO-UI/packages/releases/download/apt-pool-lilygo-ui-lora-sdr/sha256-7f1f273d9e8bc14178c0f492cad3409c9751b0948979edc5b237373da103bd19.deb"
+    }
+  }
+}
