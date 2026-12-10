@@ -1,0 +1,76 @@
+{
+  "$schema": "https://raw.githubusercontent.com/LILYGO-UI/packages/main/registry-release.schema.json",
+  "schema_version": 1,
+  "status": "published",
+  "submitted_by": "lbuque",
+  "manifest": {
+    "$schema": "https://raw.githubusercontent.com/LILYGO-UI/packages/main/publish.schema.json",
+    "schema_version": 1,
+    "package": "lilygo-ui-codex-rc",
+    "version": "0.1.0",
+    "app_id": "cc.lilygo.ui.CodexRc",
+    "title": "Codex RC",
+    "summary": "Remote control for Codex desktop projects and tasks",
+    "description": "Browse desktop projects, steer running tasks and review approvals using a Wi-Fi pairing code.",
+    "authors": [
+      {
+        "name": "lbuque",
+        "email": "110239031@qq.com"
+      }
+    ],
+    "categories": [
+      "Development"
+    ],
+    "license": "MIT",
+    "source_repo": "https://github.com/LILYGO-UI/template",
+    "homepage": "https://github.com/LILYGO-UI/template",
+    "assets": {
+      "icon": "assets/sha256/e5/e5e50508b28af8e49910c4a9df32718ab942d543d1c2235b4ef2f628c2710c80.png",
+      "screenshots": [
+        {
+          "path": "assets/sha256/15/152f7ecc9ed3735ee8cccc7f8f7279bbd40fd7fb2255d4991c67fd1984b74301.png",
+          "caption": "Desktop task approval on Codex RC"
+        }
+      ]
+    },
+    "permissions": [
+      {
+        "id": "network",
+        "reason": "Discover and connect to a paired development computer over Wi-Fi"
+      },
+      {
+        "id": "filesystem",
+        "reason": "Store application settings",
+        "access": "read-write",
+        "scope": "app-data"
+      }
+    ],
+    "compatibility": {
+      "architectures": [
+        "arm64"
+      ],
+      "min_appkit_version": "0.1.0"
+    },
+    "launcher": {
+      "order": 90
+    }
+  },
+  "artifact": {
+    "architecture": "arm64",
+    "size": 1143822,
+    "sha256": "290fc59ac0d8b9a091e0681a2518991501cdebda209ecd28a032f482de38f9ed",
+    "media_type": "application/vnd.debian.binary-package",
+    "source": {
+      "repository": "lbuque/packages",
+      "tag": "lpm-staging-lilygo-ui-codex-rc-0.1.0-290fc59ac0d8",
+      "asset": "sha256-290fc59ac0d8b9a091e0681a2518991501cdebda209ecd28a032f482de38f9ed.deb",
+      "url": "https://github.com/lbuque/packages/releases/download/lpm-staging-lilygo-ui-codex-rc-0.1.0-290fc59ac0d8/sha256-290fc59ac0d8b9a091e0681a2518991501cdebda209ecd28a032f482de38f9ed.deb"
+    },
+    "central": {
+      "repository": "LILYGO-UI/packages",
+      "tag": "apt-pool-lilygo-ui-codex-rc",
+      "asset": "sha256-290fc59ac0d8b9a091e0681a2518991501cdebda209ecd28a032f482de38f9ed.deb",
+      "url": "https://github.com/LILYGO-UI/packages/releases/download/apt-pool-lilygo-ui-codex-rc/sha256-290fc59ac0d8b9a091e0681a2518991501cdebda209ecd28a032f482de38f9ed.deb"
+    }
+  }
+}
