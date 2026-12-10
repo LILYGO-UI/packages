@@ -1,0 +1,109 @@
+{
+  "$schema": "https://raw.githubusercontent.com/LILYGO-UI/packages/main/registry-release.schema.json",
+  "schema_version": 1,
+  "status": "published",
+  "submitted_by": "lbuque",
+  "manifest": {
+    "$schema": "https://raw.githubusercontent.com/LILYGO-UI/packages/main/publish.schema.json",
+    "schema_version": 1,
+    "package": "lilygo-ui-factory-test",
+    "version": "0.1.0",
+    "app_id": "cc.lilygo.ui.FactoryTest",
+    "title": "Factory Test",
+    "summary": "Check CM0 and K230 hardware by category",
+    "description": "Choose a hardware check, follow the on-screen instructions and review the result for your display, speaker, battery and other components.",
+    "authors": [
+      {
+        "name": "lbuque",
+        "email": "110239031@qq.com"
+      }
+    ],
+    "categories": [
+      "System",
+      "Utilities"
+    ],
+    "license": "MIT",
+    "source_repo": "https://github.com/LILYGO-UI/factory-test.git",
+    "homepage": "https://github.com/LILYGO-UI/factory-test.git",
+    "assets": {
+      "icon": "assets/sha256/2d/2d2a6ca62ce114efbac07222d4d6365a7221a63cddb184bf953fe68213cecdc6.png",
+      "screenshots": [
+        {
+          "path": "assets/sha256/bd/bd3a5c351ac675a352db9d22a424f9d4a792c76afb94963fdd2b2de0c5585ee9.png",
+          "caption": "Hardware checks by category in the simulator"
+        }
+      ]
+    },
+    "permissions": [
+      {
+        "id": "network",
+        "reason": "Inspect Wi-Fi and Ethernet links"
+      },
+      {
+        "id": "filesystem",
+        "reason": "Verify storage with a temporary readback file",
+        "access": "read-write",
+        "scope": "app-data"
+      },
+      {
+        "id": "camera",
+        "reason": "Stream camera frames to the live preview"
+      },
+      {
+        "id": "microphone",
+        "reason": "Display a live waveform from the microphone"
+      },
+      {
+        "id": "bluetooth",
+        "reason": "Power on and verify the system Bluetooth controller during a check"
+      },
+      {
+        "id": "imu",
+        "reason": "Read all six IMU channels on CM0"
+      },
+      {
+        "id": "i2c",
+        "reason": "Measure the K230 AHT20 when no hwmon driver owns it"
+      },
+      {
+        "id": "serial",
+        "reason": "Verify the modem and K230 BLE bridge responses"
+      },
+      {
+        "id": "gpio",
+        "reason": "Pulse the keyboard indicators and claim the radio reset and busy lines"
+      },
+      {
+        "id": "spi",
+        "reason": "Read the fitted LoRa chip identification"
+      }
+    ],
+    "compatibility": {
+      "architectures": [
+        "riscv64"
+      ],
+      "min_appkit_version": "0.1.0"
+    },
+    "launcher": {
+      "order": 90
+    }
+  },
+  "artifact": {
+    "architecture": "riscv64",
+    "size": 650124,
+    "sha256": "552cdd3900902e5ea87d347f5cd055f4cb3feeced3ce5a6e9cdf5909bbc9ff71",
+    "media_type": "application/vnd.debian.binary-package",
+    "source": {
+      "repository": "lbuque/packages",
+      "tag": "lpm-staging-lilygo-ui-factory-test-0.1.0-552cdd390090",
+      "asset": "sha256-552cdd3900902e5ea87d347f5cd055f4cb3feeced3ce5a6e9cdf5909bbc9ff71.deb",
+      "url": "https://github.com/lbuque/packages/releases/download/lpm-staging-lilygo-ui-factory-test-0.1.0-552cdd390090/sha256-552cdd3900902e5ea87d347f5cd055f4cb3feeced3ce5a6e9cdf5909bbc9ff71.deb"
+    },
+    "central": {
+      "repository": "LILYGO-UI/packages",
+      "tag": "apt-pool-lilygo-ui-factory-test",
+      "asset": "sha256-552cdd3900902e5ea87d347f5cd055f4cb3feeced3ce5a6e9cdf5909bbc9ff71.deb",
+      "url": "https://github.com/LILYGO-UI/packages/releases/download/apt-pool-lilygo-ui-factory-test/sha256-552cdd3900902e5ea87d347f5cd055f4cb3feeced3ce5a6e9cdf5909bbc9ff71.deb"
+    }
+  }
+}
