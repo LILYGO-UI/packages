@@ -1,0 +1,35 @@
+{
+  "$schema": "https://raw.githubusercontent.com/LILYGO-UI/packages/main/runtime-release.schema.json",
+  "schema_version": 1,
+  "status": "published",
+  "submitted_by": "lbuque",
+  "manifest": {
+    "$schema": "https://raw.githubusercontent.com/LILYGO-UI/packages/main/runtime-release.schema.json",
+    "schema_version": 1,
+    "package": "lilygo-ui-use",
+    "version": "0.1.0",
+    "compatibility": {
+      "architectures": [
+        "riscv64"
+      ]
+    }
+  },
+  "artifact": {
+    "architecture": "riscv64",
+    "size": 108566,
+    "sha256": "5c3456d17ef83334d528a335e89547b9aa828a2804fb039339650f588a38d8a0",
+    "media_type": "application/vnd.debian.binary-package",
+    "source": {
+      "repository": "lbuque/packages",
+      "tag": "lpm-staging-lilygo-ui-use-0.1.0-5c3456d17ef8",
+      "asset": "sha256-5c3456d17ef83334d528a335e89547b9aa828a2804fb039339650f588a38d8a0.deb",
+      "url": "https://github.com/lbuque/packages/releases/download/lpm-staging-lilygo-ui-use-0.1.0-5c3456d17ef8/sha256-5c3456d17ef83334d528a335e89547b9aa828a2804fb039339650f588a38d8a0.deb"
+    },
+    "central": {
+      "repository": "LILYGO-UI/packages",
+      "tag": "apt-pool-lilygo-ui-use",
+      "asset": "sha256-5c3456d17ef83334d528a335e89547b9aa828a2804fb039339650f588a38d8a0.deb",
+      "url": "https://github.com/LILYGO-UI/packages/releases/download/apt-pool-lilygo-ui-use/sha256-5c3456d17ef83334d528a335e89547b9aa828a2804fb039339650f588a38d8a0.deb"
+    }
+  }
+}
