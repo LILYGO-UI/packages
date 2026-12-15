@@ -1,0 +1,35 @@
+{
+  "$schema": "https://raw.githubusercontent.com/LILYGO-UI/packages/main/runtime-release.schema.json",
+  "schema_version": 1,
+  "status": "published",
+  "submitted_by": "lbuque",
+  "manifest": {
+    "$schema": "https://raw.githubusercontent.com/LILYGO-UI/packages/main/runtime-release.schema.json",
+    "schema_version": 1,
+    "package": "lilygo-ui-pinyin",
+    "version": "0.1.0",
+    "compatibility": {
+      "architectures": [
+        "all"
+      ]
+    }
+  },
+  "artifact": {
+    "architecture": "all",
+    "size": 540772,
+    "sha256": "4dcdcd77a95ab45c1ddd816876a788f2dc491fbbb6ce284799ed498803c7f1dd",
+    "media_type": "application/vnd.debian.binary-package",
+    "source": {
+      "repository": "lbuque/packages",
+      "tag": "lpm-staging-lilygo-ui-pinyin-0.1.0-4dcdcd77a95a",
+      "asset": "sha256-4dcdcd77a95ab45c1ddd816876a788f2dc491fbbb6ce284799ed498803c7f1dd.deb",
+      "url": "https://github.com/lbuque/packages/releases/download/lpm-staging-lilygo-ui-pinyin-0.1.0-4dcdcd77a95a/sha256-4dcdcd77a95ab45c1ddd816876a788f2dc491fbbb6ce284799ed498803c7f1dd.deb"
+    },
+    "central": {
+      "repository": "LILYGO-UI/packages",
+      "tag": "apt-pool-lilygo-ui-pinyin",
+      "asset": "sha256-4dcdcd77a95ab45c1ddd816876a788f2dc491fbbb6ce284799ed498803c7f1dd.deb",
+      "url": "https://github.com/LILYGO-UI/packages/releases/download/apt-pool-lilygo-ui-pinyin/sha256-4dcdcd77a95ab45c1ddd816876a788f2dc491fbbb6ce284799ed498803c7f1dd.deb"
+    }
+  }
+}
